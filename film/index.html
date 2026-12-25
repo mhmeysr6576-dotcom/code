@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Süre &amp; Ödünç — İnternet Kafe ve Kütüphane Sistemleri</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<div id="app">
+  <header id="topbar">
+    <div id="chapter"></div>
+    <h1 id="scene-title"></h1>
+    <div id="progress"><div id="progress-fill"></div></div>
+  </header>
+  <main id="stage"></main>
+  <footer id="bottombar">
+    <p id="subtitle"></p>
+    <div id="controls">
+      <button id="btn-prev">⏮ Önceki</button>
+      <button id="btn-play">⏸ Duraklat</button>
+      <button id="btn-next">Sonraki ⏭</button>
+      <button id="btn-voice" class="on">🔊 Sesli Anlatım</button>
+      <button id="btn-music">🎵 Müzik</button>
+    </div>
+    <div id="dots"></div>
+  </footer>
+</div>
+
+<div id="start-overlay">
+  <h1>SÜRE <span>&amp;</span> ÖDÜNÇ</h1>
+  <p>İnternet kafelerde bilgisayar kullanım süresi takibi ve kütüphanelerde kitap ödünç alma–iade sistemlerini
+     animasyonlar ve sesli anlatımla anlatan kısa film. Yazılar sabit alanlarda, üst üste binmeden gösterilir.</p>
+  <button id="start-btn">▶ Filmi Başlat</button>
+  <p style="font-size:13px">Sesli anlatım için cihaz sesinizi açmayı unutmayın. Tarayıcı Türkçe ses bulamazsa varsayılan sesi kullanır.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
